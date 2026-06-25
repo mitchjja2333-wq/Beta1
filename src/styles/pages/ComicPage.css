@@ -1,0 +1,65 @@
+.comic-page {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.comic-illustration {
+  width: 100%;
+  max-width: 800px;
+  height: 400px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 40px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+}
+
+.illustration-placeholder {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.5);
+  font-weight: 600;
+}
+
+.comic-content {
+  text-align: center;
+  max-width: 600px;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.comic-title {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.comic-narration {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  font-style: italic;
+  opacity: 0.95;
+}
+
+@media (max-width: 768px) {
+  .comic-illustration {
+    height: 250px;
+    margin-bottom: 30px;
+  }
+  
+  .comic-title {
+    font-size: 1.5rem;
+  }
+  
+  .comic-narration {
+    font-size: 1rem;
+  }
+}
